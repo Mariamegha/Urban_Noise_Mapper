@@ -1,0 +1,15 @@
+{
+  "name": "urban-noise-mapper",
+  "version": "1.0.0",
+  "description": "AI-Powered Urban Noise Pollution Mapper",
+  "private": true,
+  "scripts": {
+    "setup": "bash setup.sh",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:ml": "cd ml-model && python inference/flask_api.py",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "build": "cd frontend && npm run build"
+  }
+}
